@@ -1,0 +1,61 @@
+{
+    "extensions.ignoreRecommendations": true,
+    "workbench.remoteIndicator.showExtensionRecommendations": false,
+    "workbench.startupEditor": "none",
+    "editor.fontSize": 17,
+    "editor.fontFamily": "JetBrains Mono, monospace",
+    "editor.fontLigatures": true,
+    "terminal.integrated.fontFamily": "JetBrains Mono",
+    "terminal.integrated.fontSize": 14,
+    "editor.formatOnSave": true,
+    "workbench.colorTheme": "GitHub Dark Default",
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmPasteNative": false,
+    "redhat.telemetry.enabled": true,
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "workbench.productIconTheme": "material-product-icons",
+    "git.openRepositoryInParentFolders": "never",
+    "files.autoSave": "afterDelay",
+    "workbench.iconTheme": "helium-icon-theme",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-24",
+            "path": "/usr/lib/jvm/jdk-24.0.2-oracle-x64",
+            "default": true
+        }
+    ],
+    "java.codeGeneration.hashCodeEquals.useJava7Objects": true,
+    "java.codeGeneration.hashCodeEquals.useInstanceof": true,
+    "java.saveActions.organizeImports": true,
+    "liveServer.settings.donotShowInfoMsg": true
+}
